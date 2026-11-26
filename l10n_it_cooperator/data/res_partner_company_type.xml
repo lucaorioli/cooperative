@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 Luca Orioli <lucaorioli@gmail.com>
+     License AGPL-3.0 or later (https://www.gnu.org/licenses/agpl). -->
+<odoo noupdate="1">
+    <record id="res_partner_company_type_di" model="res.partner.company.type">
+        <field name="name">Sole proprietorship (ditta individuale)</field>
+        <field name="shortcut">D.I.</field>
+    </record>
+    <record id="res_partner_company_type_snc" model="res.partner.company.type">
+        <field name="name">General partnership (S.n.c.)</field>
+        <field name="shortcut">S.n.c.</field>
+    </record>
+    <record id="res_partner_company_type_sas" model="res.partner.company.type">
+        <field name="name">Limited partnership (S.a.s.)</field>
+        <field name="shortcut">S.a.s.</field>
+    </record>
+    <record id="res_partner_company_type_srl" model="res.partner.company.type">
+        <field name="name">Limited liability company (S.r.l.)</field>
+        <field name="shortcut">S.r.l.</field>
+    </record>
+    <record id="res_partner_company_type_srls" model="res.partner.company.type">
+        <field name="name">Simplified limited liability company (S.r.l.s.)</field>
+        <field name="shortcut">S.r.l.s.</field>
+    </record>
+    <record id="res_partner_company_type_spa" model="res.partner.company.type">
+        <field name="name">Joint-stock company (S.p.A.)</field>
+        <field name="shortcut">S.p.A.</field>
+    </record>
+    <record id="res_partner_company_type_sapa" model="res.partner.company.type">
+        <field name="name">Partnership limited by shares (S.a.p.A.)</field>
+        <field name="shortcut">S.a.p.A.</field>
+    </record>
+    <record id="res_partner_company_type_coop" model="res.partner.company.type">
+        <field name="name">Cooperative society (Soc. coop.)</field>
+        <field name="shortcut">Soc. coop.</field>
+    </record>
+    <record id="res_partner_company_type_coop_soc" model="res.partner.company.type">
+        <field name="name">Social cooperative (Coop. sociale)</field>
+        <field name="shortcut">Coop. sociale</field>
+    </record>
+    <record id="res_partner_company_type_consortium" model="res.partner.company.type">
+        <field name="name">Consortium</field>
+    </record>
+    <record id="res_partner_company_type_association" model="res.partner.company.type">
+        <field name="name">Association</field>
+    </record>
+    <record id="res_partner_company_type_foundation" model="res.partner.company.type">
+        <field name="name">Foundation</field>
+    </record>
+    <record id="res_partner_company_type_public" model="res.partner.company.type">
+        <field name="name">Public body</field>
+    </record>
+</odoo>
